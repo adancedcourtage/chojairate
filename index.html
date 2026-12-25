@@ -581,7 +581,7 @@ dialog::backdrop{background:rgba(23,53,42,.5);backdrop-filter:blur(8px)}
   <div class="wrap">
     <div class="section-head reveal">
       <p class="eyebrow" data-fr="La boutique" data-ar="المتجر">La boutique</p>
-      <h2 id="gamme-title" data-html-fr="Soixante-neuf produits, <em>suspendus.</em>" data-html-ar="تسعة وستون منتجاً <em>معلّقاً.</em>">Soixante-neuf produits, <em>suspendus.</em></h2>
+      <h2 id="gamme-title" data-html-fr="Soixante et onze produits, <em>suspendus.</em>" data-html-ar="واحد وسبعون منتجاً <em>معلّقاً.</em>">Soixante et onze produits, <em>suspendus.</em></h2>
       <p class="lead" data-fr="Huiles essentielles, huiles végétales, soins du visage et du corps, eaux florales. Touchez une arche pour ouvrir la fiche." data-ar="زيوت عطرية، زيوت نباتية، عناية بالوجه والجسم، مياه زهرية. المسي قوساً لفتح البطاقة.">Huiles essentielles, huiles végétales, soins du visage et du corps, eaux florales. Touchez une arche pour ouvrir la fiche.</p>
     </div>
     <div class="filters reveal" id="filters" role="group" aria-label="Filtrer la gamme"></div>
@@ -1110,7 +1110,15 @@ var P = [
   cfr:'Hydrolat de sidr, moringa, vitamines et nila.',car:'يتكون من مقطر السدر والمورينغا وفيتامينات ونيلة.',
   dfr:'Aide à éclaircir et unifier le teint, et à atténuer les taches dues au soleil ou à l’âge.',
   dar:'يساعد في تفتيح لون البشرة وتوحيد مظهرها وإزالة التصبغات الناتجة عن الشمس أو التقدم في العمر.',
-  ufr:'Appliquer en couche fine sur le visage propre, laisser poser puis rincer à l’eau tiède.',uar:'يوضع طبقة رقيقة على وجه نظيف، يُترك ثم يُشطف بماء فاتر.',fmt:'100 g'}
+  ufr:'Appliquer en couche fine sur le visage propre, laisser poser puis rincer à l’eau tiède.',uar:'يوضع طبقة رقيقة على وجه نظيف، يُترك ثم يُشطف بماء فاتر.',fmt:'100 g'},
+ {id:'deodorant-arbre-a-the',price:49,cat:'hygiene',fr:'Déodorant naturel à l’arbre à thé',ar:'مزيل العرق بشجرة الشاي',
+  dfr:'Déodorant naturel à l’arbre à thé, sans alcool.',dar:'مزيل عرق طبيعي بشجرة الشاي، بدون كحول.',
+  cfr:'Hydrolat et huile essentielle d’arbre à thé, alun (chebba) et autres composants.',car:'مقطر شجرة الشاي، الزيت الأساسي لشجرة الشاي، الشبة ومكونات أخرى.',
+  ufr:'Appliquer sur les aisselles propres et sèches.',uar:'يوضع على الإبطين نظيفين وجافين.',fmt:'50 ml'},
+ {id:'creme-mains-encens',price:45,cat:'corps',fr:'Crème pour les mains à la résine d’encens',ar:'كريم اليدين باللبان',
+  dfr:'Hydrate et protège les mains, aide à soigner les fissures et prend soin des ongles.',dar:'يرطب اليدين ويحميهما، يساعد على علاج التشققات ويعتني بالأظافر.',
+  cfr:'Résine d’encens, huile d’argan, vitamine E.',car:'اللبان، زيت الأركان، فيتامين E.',
+  ufr:'Appliquer une petite quantité sur les mains et les ongles, puis masser.',uar:'توضع كمية صغيرة على اليدين والأظافر مع التدليك.',fmt:'100 ml'}
 ];
 var STUDIO_PHOTOS = new Set([]);
 P.forEach(function(p){ if(STUDIO_PHOTOS.has(p.id)) p.studioPhoto = 'img/'+p.id+'-studio.webp'; });
